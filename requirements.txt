@@ -1,0 +1,7 @@
+pip install fal-client pillow requests opencv-python gradio
+c8e303a0-a544-466e-bba7-953d3d14056b:402f5b31363a98dce49b03daa1cfb99a api key fal ai
+
+
+
+
+ 
